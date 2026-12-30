@@ -4,7 +4,7 @@ import RightContent from './RightContent'
 
 const Page1Content = (props) => {
   return (
-    <div className='py-10 flex items-center justify-between h-[90vh] gap-10 px-18'>
+    <div className='py-12 pt-5 flex items-center justify-between h-[90vh] gap-10 px-18'>
       <LeftContent/>
       <RightContent users={props.users}/>
     </div>
